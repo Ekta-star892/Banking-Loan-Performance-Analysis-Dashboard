@@ -46,4 +46,7 @@ Dashboard supports data-driven decision-making for credit risk and growth strate
 
 # Screenshots
 https://github.com/Ekta-star892/Banking-Loan-Performance-Analysis-Dashboard/blob/main/Customer%20Behaviour%20Dashboard%20.png
+
 https://github.com/Ekta-star892/Banking-Loan-Performance-Analysis-Dashboard/blob/main/Banking%20and%20Loan%20Performance%20.png
+
+https://github.com/Ekta-star892/Banking-Loan-Performance-Analysis-Dashboard/blob/main/Banking%20powerbi%20template.pbit

@@ -43,3 +43,6 @@ Highlighted demographic segments for targeted marketing.
 Enabled management to monitor loan distribution and customer segmentation in real-time.
 
 Dashboard supports data-driven decision-making for credit risk and growth strategy.
+
+# Screenshots
+https://github.com/Ekta-star892/Banking-Loan-Performance-Analysis-Dashboard/blob/main/Customer%20Behaviour%20Dashboard%20.png
